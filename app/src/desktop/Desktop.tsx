@@ -95,7 +95,7 @@ function DHome({ app }: P) {
   const allDone = !next;
   const total = Object.values(lesson.minutes).reduce((a, b) => a + b, 0);
   const mins = (id: string) => lesson.minutes[id === 'spoken' ? 'phrases' : (id as 'story')];
-  const wide: HeroTileT[] = lesson.heroWide ?? [{ pattern: 'checker', a: 'green-900', b: 'green-500' }, ...lesson.hero];
+  const wide: HeroTileT[] = lesson.heroWide ?? [{ pattern: 'checker', a: 'sky-500', b: 'lilac-500' }, ...lesson.hero];
   const stepTile = stepColors(wide, lesson.number);
   const hc = heroColors(lesson.heroPair);
   const desc: Record<string, string> = {

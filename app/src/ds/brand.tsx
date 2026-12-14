@@ -98,10 +98,15 @@ export function ShapeTile({ shape = 'arch', bg, fg, accent, size, eyes, look, bl
     <div style={{ width: '80%', height: '40%', borderRadius: ARCH, background: F, position: 'absolute', bottom: 0 }} />
   </>;
   else if (shape === 'flower') {
-    const p = (l: string, t: string) => <span style={{ position: 'absolute', left: l, top: t, width: '50%', height: '50%', borderRadius: '50%', background: F }} />;
-    inner = <div style={{ position: 'relative', width: '70%', height: '70%' }}>
-      {p('0%', '25%')}{p('50%', '25%')}{p('25%', '0%')}{p('25%', '50%')}
-      {!at && <span style={{ position: 'absolute', left: '35%', top: '35%', width: '30%', height: '30%', borderRadius: '50%', background: A }} />}
+    // Eight round petals around a round centre (a blob flower).
+    const petals = Array.from({ length: 8 }, (_, i) => {
+      const a = (i * Math.PI) / 4;
+      return <span key={i} style={{ position: 'absolute', left: `${50 + 27 * Math.cos(a) - 16.5}%`, top: `${50 + 27 * Math.sin(a) - 16.5}%`, width: '33%', height: '33%', borderRadius: '50%', background: F }} />;
+    });
+    inner = <div style={{ position: 'relative', width: '76%', height: '76%' }}>
+      {petals}
+      <span style={{ position: 'absolute', left: '23%', top: '23%', width: '54%', height: '54%', borderRadius: '50%', background: F }} />
+      {!at && <span style={{ position: 'absolute', left: '37%', top: '37%', width: '26%', height: '26%', borderRadius: '50%', background: A }} />}
     </div>;
   } else if (shape === 'asterisk') inner = <div style={{ font: '800 1em/1 var(--font-display)', fontSize: 'calc(var(--tile, 120px) * 1.25)', color: F, marginTop: 'calc(var(--tile, 120px) * 0.48)' }}>*</div>;
   else if (shape === 'pill') inner = <div style={{ ...center, width: '76%', height: '34%', borderRadius: 999, background: F }}>{children}</div>;

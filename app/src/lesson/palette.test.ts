@@ -7,7 +7,7 @@ import { LessonSchema, type HeroTileT } from './schema';
 const dir = join(__dirname, '../../public/lessons');
 const lessons = readdirSync(dir).filter(f => /^lesson-\d{3,}\.json$/.test(f)).sort()
   .map(f => LessonSchema.parse(JSON.parse(readFileSync(join(dir, f), 'utf8'))));
-const wide = (l: (typeof lessons)[number]): HeroTileT[] => l.heroWide ?? [{ pattern: 'checker', a: 'green-900', b: 'green-500' }, ...l.hero];
+const wide = (l: (typeof lessons)[number]): HeroTileT[] => l.heroWide ?? [{ pattern: 'checker', a: 'sky-500', b: 'lilac-500' }, ...l.hero];
 
 describe('step tile colours', () => {
   it.each(lessons.map((l, i) => [i + 1, l] as const))('lesson %i: 4 different colours, covering what the hero leaves out', (n, l) => {

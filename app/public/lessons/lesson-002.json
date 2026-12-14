@@ -28,11 +28,7 @@
     }
   ],
   "heroWide": [
-    {
-      "pattern": "clouds",
-      "a": "sky-100",
-      "b": "sky-300"
-    },
+    { "pattern": "stripes", "a": "sky-500", "b": "sky-300" },
     {
       "image": "illo-tower-fog.svg",
       "bg": "lilac-500",

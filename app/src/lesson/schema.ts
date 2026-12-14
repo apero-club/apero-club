@@ -40,7 +40,7 @@ const HeroTile = z.union([
   }).strict(),
   z.object({
     /** A brand pattern (desktop hero only). Never behind text. */
-    pattern: z.enum(['checker', 'halves', 'clouds']),
+    pattern: z.enum(['checker', 'domes', 'stripes']),
     a: Token,
     b: Token,
   }).strict(),

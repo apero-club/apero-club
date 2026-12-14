@@ -45,11 +45,7 @@
       "bg": "green-300",
       "alt": ""
     },
-    {
-      "pattern": "halves",
-      "a": "pink-500",
-      "b": "pink-300"
-    }
+    { "pattern": "domes", "a": "pink-300", "b": "orange-500" }
   ],
   "place": "Belleville, 20e",
   "cast": [

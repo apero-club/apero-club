@@ -33,11 +33,7 @@
       "bg": "orange-500",
       "alt": ""
     },
-    {
-      "pattern": "halves",
-      "a": "sky-500",
-      "b": "sky-300"
-    },
+    { "pattern": "domes", "a": "sky-300", "b": "sky-500" },
     {
       "shape": "arch",
       "bg": "green-900",

@@ -3,7 +3,7 @@ import { tok } from '../ds/brand';
 import { heroPair } from '../styles/theme';
 import { isPreview } from '../lesson/load';
 
-/** In preview mode, ?pair=forest-sun in the address tries another pair on any lesson. */
+/** In preview mode, ?pair=teal-sun in the address tries another pair on any lesson. */
 const previewPair = () => (typeof window !== 'undefined' && isPreview() ? new URLSearchParams(window.location.search).get('pair') ?? undefined : undefined);
 
 /**
