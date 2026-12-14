@@ -40,7 +40,7 @@
       "eyes": "look",
       "blink": true
     },
-    { "pattern": "checker", "a": "sky-500", "b": "lilac-500" },
+    { "pattern": "checker", "a": "sky-500", "b": "sun-300" },
     {
       "image": "illo-croissant.svg",
       "bg": "orange-500",
