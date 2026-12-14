@@ -4,7 +4,7 @@ Prompts for the Décrire illustrations, written for the image tool. Every brief 
 
 ## Shared style
 
-Flat, playful vector-style illustration with simple rounded shapes, no outlines, minimal flat shading, and a limited palette of electric ultramarine blue, hot pink and magenta, soft lilac, warm orange, cream, and small accents of dark green. Characters have big round white eyes with black pupils. The recurring blue pigeon appears somewhere, unbothered. Square format, simple and uncluttered, generous margins on the left and right. No text anywhere.
+Flat, playful vector-style illustration with simple rounded shapes, no outlines, minimal flat shading, and a limited palette of electric ultramarine blue, hot pink and magenta, soft lilac, warm orange, mustard, cream, and small accents of bright sky blue and mint. Characters have big round white eyes with black pupils. The recurring blue pigeon appears somewhere, unbothered. Square format, simple and uncluttered, generous margins on the left and right. No text anywhere.
 
 ## Lesson 8: La table réservée
 

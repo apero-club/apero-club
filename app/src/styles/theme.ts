@@ -13,7 +13,7 @@ export type HeroPair = { id: string; name: string; bg: string; accent: string };
 
 export const HERO_PAIRS = [
   { id: 'ultramarine-pink', name: 'Ultramarine + pink', bg: 'violet-500', accent: 'lilac-500' },
-  { id: 'forest-sun', name: 'Forest + sun', bg: 'green-900', accent: 'sun-300' },
+  { id: 'teal-sun', name: 'Deep teal + sun', bg: 'green-900', accent: 'sun-300' },
   { id: 'plum-pink', name: 'Plum + pink', bg: 'pink-900', accent: 'pink-300' },
   { id: 'midnight-sky', name: 'Midnight + sky', bg: 'sky-900', accent: 'sky-300' },
   { id: 'tangerine-midnight', name: 'Tangerine + midnight', bg: 'orange-500', accent: 'violet-900' },

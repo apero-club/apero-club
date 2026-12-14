@@ -13,6 +13,6 @@
     <circle cx="58" cy="152" r="5"/><circle cx="142" cy="152" r="5"/>
   </g>
   <!-- glass with a reflection -->
-  <ellipse cx="100" cy="104" rx="39" ry="59" fill="#ADD1F1"/>
+  <ellipse cx="100" cy="104" rx="39" ry="59" fill="#A8D8FB"/>
   <path d="M78 80 L104 54 M76 100 L116 60" stroke="#FFFFFF" stroke-width="7" stroke-linecap="round"/>
 </svg>

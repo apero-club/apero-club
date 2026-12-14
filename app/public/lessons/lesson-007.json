@@ -33,11 +33,7 @@
       "bg": "orange-500",
       "alt": ""
     },
-    {
-      "pattern": "clouds",
-      "a": "lilac-300",
-      "b": "lilac-500"
-    },
+    { "pattern": "stripes", "a": "lilac-500", "b": "lilac-300" },
     {
       "image": "illo-umbrella.svg",
       "bg": "sun-300",

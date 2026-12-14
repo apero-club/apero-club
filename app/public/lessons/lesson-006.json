@@ -45,11 +45,7 @@
       "bg": "sky-300",
       "alt": ""
     },
-    {
-      "pattern": "halves",
-      "a": "green-900",
-      "b": "green-500"
-    }
+    { "pattern": "domes", "a": "pink-500", "b": "green-300" }
   ],
   "place": "le Marais, 3e",
   "cast": [

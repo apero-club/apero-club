@@ -40,11 +40,7 @@
       "bg": "pink-500",
       "alt": ""
     },
-    {
-      "pattern": "checker",
-      "a": "green-900",
-      "b": "green-500"
-    },
+    { "pattern": "checker", "a": "orange-500", "b": "pink-300" },
     {
       "image": "illo-rose.svg",
       "bg": "sky-300",

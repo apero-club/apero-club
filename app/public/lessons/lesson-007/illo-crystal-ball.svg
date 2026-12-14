@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-label="A crystal ball">
   <!-- Lesson 7 hero tile: Madame Zara's crystal ball. Flat brand colours, transparent background. -->
-  <circle cx="100" cy="92" r="62" fill="#ADD1F1"/>
+  <circle cx="100" cy="92" r="62" fill="#A8D8FB"/>
   <circle cx="100" cy="92" r="46" fill="#F7CDF4"/>
   <circle cx="100" cy="92" r="28" fill="#F0A4EB"/>
   <path d="M68 66 C76 54 90 48 104 48" fill="none" stroke="#FFFFFF" stroke-width="9" stroke-linecap="round"/>

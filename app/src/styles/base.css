@@ -33,10 +33,11 @@ a:hover { color: var(--orange-500); }
 .t-eyebrow { font: var(--weight-bold) var(--text-xs)/1 var(--font-display); letter-spacing: var(--tracking-caps); text-transform: uppercase; }
 .t-hand { font: var(--weight-bold) 28px/1 var(--font-hand); }
 
-/* Brand patterns — CSS only. Use at large scale (module ≥ 40px), one per tile, never behind text. */
-.pat-checker { background: repeating-conic-gradient(var(--pat-a, var(--green-900)) 0 25%, var(--pat-b, var(--green-500)) 0 50%) 0 0 / var(--pat-size, 96px) calc(var(--pat-size, 96px) * 0.5); }
-.pat-halves { background: radial-gradient(circle at 0 50%, var(--pat-a, var(--orange-300)) 0 70%, transparent 70.5%) 0 0 / var(--pat-size, 80px) var(--pat-size, 80px), var(--pat-b, var(--orange-500)); }
-.pat-clouds { background: radial-gradient(circle at 50% 50%, var(--pat-a, var(--sky-300)) 0 50%, transparent 50.5%) 0 0 / calc(var(--pat-size, 64px) * 0.72) calc(var(--pat-size, 64px) * 1.2), var(--pat-b, var(--sky-500)); }
+/* Brand patterns — CSS only. Use at large scale (module ≥ 40px), one per tile, never behind text.
+   --pat-a is the shape colour, --pat-b the ground. */
+.pat-checker { background: repeating-conic-gradient(var(--pat-a, var(--sky-500)) 0 25%, var(--pat-b, var(--lilac-500)) 0 50%) 0 0 / var(--pat-size, 64px) var(--pat-size, 64px); }
+.pat-domes { background: radial-gradient(circle calc(var(--pat-size, 64px) * 0.46) at 50% 100%, var(--pat-a, var(--pink-300)) 99%, transparent 100%) 0 0 / var(--pat-size, 64px) calc(var(--pat-size, 64px) * 0.5), var(--pat-b, var(--orange-500)); }
+.pat-stripes { background: repeating-linear-gradient(90deg, var(--pat-a, var(--sky-500)) 0 calc(var(--pat-size, 64px) * 0.25), var(--pat-b, var(--sky-300)) 0 calc(var(--pat-size, 64px) * 0.5)); }
 
 /* Ribbon — one sweep per band, celebration moments only */
 .ribbon { background: var(--pat-b, var(--orange-500)) url('./ribbon-lilac.svg') center / cover no-repeat; }
