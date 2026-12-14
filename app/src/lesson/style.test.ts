@@ -122,6 +122,15 @@ describe('Today art: variety across lessons', () => {
     }
   });
 
+  it.each(lessons)('%s: no pattern pairs blue with lilac or light pink', (_id, l) => {
+    const blue = (c: string) => c.startsWith('sky-');
+    const lightPink = (c: string) => c.startsWith('lilac-') || c === 'pink-100' || c === 'pink-300';
+    for (const t of [...l.hero, ...(l.heroWide ?? [])]) if ('pattern' in t) {
+      const clash = (blue(t.a) && lightPink(t.b)) || (blue(t.b) && lightPink(t.a));
+      expect(clash, `${t.pattern} in ${t.a} and ${t.b}: blue with lilac/light pink vibrates`).toBe(false);
+    }
+  });
+
   it.each(lessons)('%s: neighbouring squares never share a background', (_id, l) => {
     const check = (row: Tile[], pairs: [number, number][], where: string) => {
       for (const [a, b] of pairs) if (row[a] && row[b]) {

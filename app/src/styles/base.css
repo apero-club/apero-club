@@ -34,8 +34,8 @@ a:hover { color: var(--orange-500); }
 .t-hand { font: var(--weight-bold) 28px/1 var(--font-hand); }
 
 /* Brand patterns — CSS only. Use at large scale (module ≥ 40px), one per tile, never behind text.
-   --pat-a is the shape colour, --pat-b the ground. */
-.pat-checker { background: repeating-conic-gradient(var(--pat-a, var(--sky-500)) 0 25%, var(--pat-b, var(--lilac-500)) 0 50%) 0 0 / var(--pat-size, 64px) var(--pat-size, 64px); }
+   --pat-a is the shape colour, --pat-b the ground. Never pair a blue (sky-*) with lilac or a light pink (pink-100, pink-300): they vibrate. */
+.pat-checker { background: repeating-conic-gradient(var(--pat-a, var(--sky-500)) 0 25%, var(--pat-b, var(--sun-300)) 0 50%) 0 0 / var(--pat-size, 64px) var(--pat-size, 64px); }
 .pat-domes { background: radial-gradient(circle calc(var(--pat-size, 64px) * 0.46) at 50% 100%, var(--pat-a, var(--pink-300)) 99%, transparent 100%) 0 0 / var(--pat-size, 64px) calc(var(--pat-size, 64px) * 0.5), var(--pat-b, var(--orange-500)); }
 .pat-stripes { background: repeating-linear-gradient(90deg, var(--pat-a, var(--sky-500)) 0 calc(var(--pat-size, 64px) * 0.25), var(--pat-b, var(--sky-300)) 0 calc(var(--pat-size, 64px) * 0.5)); }
 
